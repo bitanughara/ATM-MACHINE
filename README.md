@@ -1,2 +1,19 @@
-# ATM-MACHINE
-Beginner-friendly Java ATM Machine project demonstrating core programming concepts such as conditionals, loops, and user interaction.
+# ATM Machine
+
+A simple ATM Machine project built using Java.
+
+## Features
+- Check Balance
+- Deposit Money
+- Withdraw Money
+- Menu-Driven Interface
+- Exit Option
+
+## Technologies Used
+- Java
+- Scanner Class
+- Switch Statement
+- Loops
+
+## Author
+Bitanu Ghara
